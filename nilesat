@@ -1,0 +1,16 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="MBC1" tvg-name="MBC 1" group-title="General",MBC 1
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sa.m3u
+
+#EXTINF:-1 tvg-id="AlJazeera" tvg-name="Al Jazeera" group-title="News",Al Jazeera
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/qa.m3u
+
+#EXTINF:-1 tvg-id="RotanaCinema" tvg-name="Rotana Cinema" group-title="Movies",Rotana Cinema
+https://raw.githubusercontent.com/SaidChihabi/IPTV-Arabic-Channels/main/playlist.m3u
+
+#EXTINF:-1 tvg-id="SaudiQuran" tvg-name="Saudi Quran" group-title="Religious",Saudi Quran
+https://raw.githubusercontent.com/SaidChihabi/IPTV-Arabic-Channels/main/playlist.m3u
+
+#EXTINF:-1 tvg-id="Ajyal" tvg-name="Ajyal TV" group-title="Kids",Ajyal TV
+https://raw.githubusercontent.com/SaidChihabi/IPTV-Arabic-Channels/main/playlist.m3u
